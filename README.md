@@ -16,7 +16,7 @@ Custom domain setup can follow later. No domain configuration is included becaus
 
 - `index.html`: homepage, introduction, and selected work collection.
 - `work/position-paper.html`, `work/status-report.html`, `work/outside-course.html`: artifact pages and reflection prompts.
-- `writing-approach.html`: proposed thesis and outline; **not a completed 750–1,500-word statement**.
+- `writers-statement.html`: proposed thesis and outline; **not a completed 750–1,500-word statement**.
 - `assets/style.css`: layout, colors, typography.
 - `documents/`: add final PDFs here, then create links from the appropriate pages. Example from `work/position-paper.html`: `<a href="../documents/position-paper.pdf">Download the position paper (PDF)</a>`.
 
