@@ -18,12 +18,11 @@ Custom domain setup can follow later. No domain configuration is included becaus
 - `selected-work.html`: artifact index.
 - `work/position-paper.html`, `work/status-report.html`, `work/outside-course.html`: artifact pages and reflection prompts.
 - `writing-approach.html`: proposed thesis and outline; **not a completed 750–1,500-word statement**.
-- `resume.html`: web résumé placeholder.
 - `about.html`: biography and contact placeholders.
 - `assets/style.css`: layout, colors, typography.
 - `documents/`: add final PDFs here, then create links from the appropriate pages. Example from `work/position-paper.html`: `<a href="../documents/position-paper.pdf">Download the position paper (PDF)</a>`.
 
-All navigation uses relative paths so the site works at a GitHub Pages project URL or a custom domain. Shared navigation/footer markup is repeated across the eight HTML files; update each when renaming the site or changing navigation.
+All navigation uses relative paths so the site works at a GitHub Pages project URL or a custom domain. Shared navigation/footer markup is repeated across the seven HTML files; update each when renaming the site or changing navigation.
 
 ## Before submitting
 
@@ -31,7 +30,7 @@ All navigation uses relative paths so the site works at a GitHub Pages project U
 - Add the real documents, their context, your role, and your reflections.
 - Identify at least one artifact from this course and one from outside it. The extra outside-course page is reserved to ensure this requirement is addressed; adjust the collection once origins are confirmed.
 - Complete the theory statement (750–1,500 words), integrating actual artifact evidence and course scholarship. Add references in the required style.
-- Add your résumé and chosen public contact information.
+- Add your chosen public contact information.
 - Remove placeholder notices only once the corresponding content is complete.
 - Check document links, keyboard navigation, and mobile layout.
 
