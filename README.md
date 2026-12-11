@@ -18,11 +18,10 @@ Custom domain setup can follow later. No domain configuration is included becaus
 - `selected-work.html`: artifact index.
 - `work/position-paper.html`, `work/status-report.html`, `work/outside-course.html`: artifact pages and reflection prompts.
 - `writing-approach.html`: proposed thesis and outline; **not a completed 750–1,500-word statement**.
-- `about.html`: biography and contact placeholders.
 - `assets/style.css`: layout, colors, typography.
 - `documents/`: add final PDFs here, then create links from the appropriate pages. Example from `work/position-paper.html`: `<a href="../documents/position-paper.pdf">Download the position paper (PDF)</a>`.
 
-All navigation uses relative paths so the site works at a GitHub Pages project URL or a custom domain. Shared navigation/footer markup is repeated across the seven HTML files; update each when renaming the site or changing navigation.
+All navigation uses relative paths so the site works at a GitHub Pages project URL or a custom domain. Shared navigation/footer markup is repeated across the six HTML files; update each when renaming the site or changing navigation.
 
 ## Before submitting
 
